@@ -27,7 +27,7 @@
     "react-native-svg": "^12.1.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.9"
+    "@babel/core": "^7.29.6"
   },
   "scripts": {
     "start": "expo start",
